@@ -34,9 +34,9 @@ initializeWeb3();
 
 // API Routes (specific endpoints first)
 app.use('/health', healthRoutes);
-app.use('/supported', paymentRoutes);
-app.use('/verify', paymentRoutes);
-app.use('/settle', paymentRoutes);
+app.get('/supported', paymentRoutes.handlers.getSupportedPayments);
+app.post('/verify', paymentRoutes.handlers.verifyPaymentRoute);
+app.post('/settle', paymentRoutes.handlers.settlePaymentRoute);
 app.use('/api', paymentRoutes);
 
 // Serve static files last (after API routes)

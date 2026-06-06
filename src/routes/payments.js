@@ -113,7 +113,7 @@ router.post('/settle', async (req, res) => {
 // Root endpoint
 router.get('/', (req, res) => {
   res.json({
-    service: 'ValiBNB',
+    service: 'BNB X402 Validator',
     description: 'Community-driven payment verification for Binance Smart Chain',
     version: '1.0.0',
     network: process.env.NETWORK || 'mainnet',

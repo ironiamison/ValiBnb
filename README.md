@@ -1,11 +1,11 @@
-# ValiBNB
+# BNB X402 Validator
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen.svg)](https://nodejs.org/)
 [![Community](https://img.shields.io/badge/community-driven-brightgreen.svg)](https://github.com)
 [![BSC](https://img.shields.io/badge/network-BSC-orange.svg)](https://www.binance.org)
 
-**ValiBNB** - A community-driven payment verification service for Binance Smart Chain (BSC). Verify and settle BNB transactions with confidence using our open-source x402 payment facilitator.
+**BNB X402 Validator** - A community-driven payment verification service for Binance Smart Chain (BSC). Verify and settle BNB transactions with confidence using our open-source x402 payment facilitator.
 
 > ⚡ Fast | 🔒 Secure | 🆓 Free Forever | 🌐 Open Source
 
@@ -13,8 +13,8 @@
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/validnb.git
-cd validnb
+git clone https://github.com/yourusername/bnb-x402-validator.git
+cd bnb-x402-validator
 
 # Install dependencies
 npm install

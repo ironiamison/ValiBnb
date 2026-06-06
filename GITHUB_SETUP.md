@@ -1,6 +1,6 @@
 # 🚀 GitHub Setup Instructions
 
-Your ValiBNB project is **100% ready** for GitHub! Here's how to publish it:
+Your BNB X402 Validator project is **100% ready** for GitHub! Here's how to publish it:
 
 ## ✅ All Files Created
 
@@ -21,7 +21,7 @@ Your ValiBNB project is **100% ready** for GitHub! Here's how to publish it:
 ### 1. Create GitHub Repository
 
 ```bash
-# Go to GitHub.com and create a new repository named "validnb"
+# Go to GitHub.com and create a new repository named "bnb-x402-validator"
 # Don't initialize with README (we already have one)
 ```
 
@@ -44,10 +44,10 @@ git init
 git add .
 
 # Create initial commit
-git commit -m "Initial commit: ValiBNB - Payment verification for BSC"
+git commit -m "Initial commit: BNB X402 Validator - Payment verification for BSC"
 
 # Add remote repository
-git remote add origin https://github.com/YOUR_USERNAME/validnb.git
+git remote add origin https://github.com/YOUR_USERNAME/bnb-x402-validator.git
 
 # Push to GitHub
 git branch -M main
@@ -116,7 +116,7 @@ Your repository will have:
 
 ## 🎉 You're All Set!
 
-Your ValiBNB project is now **production-ready** and **GitHub-ready**!
+Your BNB X402 Validator project is now **production-ready** and **GitHub-ready**!
 
 Need help? Check the CONTRIBUTING.md or open an issue.
 

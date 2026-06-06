@@ -53,7 +53,7 @@ app.use((err, req, res, next) => {
 
 app.listen(PORT, () => {
   console.log(`╔════════════════════════════════════════╗`);
-  console.log(`║          ValiBNB Validator             ║`);
+  console.log(`║        BNB X402 Validator              ║`);
   console.log(`╚════════════════════════════════════════╝`);
   console.log(`🚀 Server running on port ${PORT}`);
   console.log(`📡 Network: ${process.env.NETWORK || 'mainnet'}`);

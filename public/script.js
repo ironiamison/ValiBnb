@@ -6,9 +6,9 @@ const isProduction = window.location.hostname !== 'localhost' && window.location
 
 // Log environment info (helpful for debugging)
 if (!isProduction) {
-    console.log('🔧 ValiBNB running in development mode');
+    console.log('🔧 BNB X402 Validator running in development mode');
 } else {
-    console.log('🚀 ValiBNB running in production mode');
+    console.log('🚀 BNB X402 Validator running in production mode');
 }
 
 // Tab switching functionality
@@ -108,8 +108,6 @@ async function verifyPayment() {
     const fromAddress = document.getElementById('fromAddress').value.trim();
     const toAddress = document.getElementById('toAddress').value.trim();
     const expectedAmount = document.getElementById('expectedAmount').value.trim();
-    const contractAddress = document.getElementById('contractAddress').value.trim();
-    
     // Validation with enhanced feedback
     if (!txHash || !fromAddress || !toAddress || !expectedAmount) {
         showResult({ error: 'Please fill in all fields' }, true);
@@ -133,8 +131,7 @@ async function verifyPayment() {
                 fromAddress: fromAddress,
                 toAddress: toAddress,
                 expectedAmount: expectedAmount,
-                currency: contractAddress ? 'purge' : 'BNB',
-                contractAddress: contractAddress || undefined
+                currency: 'BNB'
             })
         });
         

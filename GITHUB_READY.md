@@ -1,6 +1,6 @@
 # 🚀 GitHub Setup Complete!
 
-Your ValiBNB project is ready to push to GitHub. Here's what to do:
+Your BNB X402 Validator project is ready to push to GitHub. Here's what to do:
 
 ## ✅ What's Done
 
@@ -16,7 +16,7 @@ Your ValiBNB project is ready to push to GitHub. Here's what to do:
 
 1. Go to [GitHub.com](https://github.com)
 2. Click "New repository"
-3. Name it: `validnb`
+3. Name it: `bnb-x402-validator`
 4. Description: "Community-driven payment verification for Binance Smart Chain"
 5. Make it **Public**
 6. **Don't** initialize with README (we have one)
@@ -26,7 +26,7 @@ Your ValiBNB project is ready to push to GitHub. Here's what to do:
 
 ```bash
 # Add your GitHub repository as remote
-git remote add origin https://github.com/YOUR_USERNAME/validnb.git
+git remote add origin https://github.com/YOUR_USERNAME/bnb-x402-validator.git
 
 # Push to GitHub
 git branch -M main
@@ -69,7 +69,7 @@ railway up
 
 ## 🎉 You're All Set!
 
-Your ValiBNB project is now:
+Your BNB X402 Validator project is now:
 - ✅ On GitHub
 - ✅ Ready to deploy
 - ✅ Community-ready

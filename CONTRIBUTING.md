@@ -1,6 +1,6 @@
-# Contributing to ValiBNB
+# Contributing to BNB X402 Validator
 
-Thank you for your interest in contributing to ValiBNB! This document provides guidelines and instructions for contributing.
+Thank you for your interest in contributing to BNB X402 Validator! This document provides guidelines and instructions for contributing.
 
 ## 🤝 Code of Conduct
 
@@ -20,8 +20,8 @@ This project adheres to a Code of Conduct that all contributors are expected to 
 1. **Fork the repository**
    ```bash
    # Fork on GitHub first, then clone
-   git clone https://github.com/YOUR_USERNAME/validnb.git
-   cd validnb
+   git clone https://github.com/YOUR_USERNAME/bnb-x402-validator.git
+   cd bnb-x402-validator
    ```
 
 2. **Install dependencies**
@@ -108,7 +108,7 @@ Before submitting a PR:
    ```
 
 5. **Open a Pull Request**
-   - Go to the ValiBNB repository on GitHub
+   - Go to the BNB X402 Validator repository on GitHub
    - Click "New Pull Request"
    - Select your branch
    - Fill out the PR template
@@ -153,7 +153,7 @@ We welcome feature suggestions! When proposing a feature:
 
 1. Check if it's already been suggested
 2. Clearly describe the use case
-3. Explain how it fits with ValiBNB's goals
+3. Explain how it fits with BNB X402 Validator's goals
 4. Consider implementation complexity
 
 ## 🎨 Code Style
@@ -201,5 +201,5 @@ Contributors will be:
 - Join discussions
 - Check existing issues/PRs
 
-Thank you for contributing to ValiBNB! 🎉
+Thank you for contributing to BNB X402 Validator! 🎉
 

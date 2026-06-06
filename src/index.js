@@ -34,9 +34,9 @@ initializeWeb3();
 
 // API Routes (specific endpoints first)
 app.use('/health', healthRoutes);
-app.use('/supported', paymentRoutes);
-app.use('/verify', paymentRoutes);
-app.use('/settle', paymentRoutes);
+app.get('/supported', paymentRoutes.handlers.getSupportedPayments);
+app.post('/verify', paymentRoutes.handlers.verifyPaymentRoute);
+app.post('/settle', paymentRoutes.handlers.settlePaymentRoute);
 app.use('/api', paymentRoutes);
 
 // Serve static files last (after API routes)
@@ -53,7 +53,7 @@ app.use((err, req, res, next) => {
 
 app.listen(PORT, () => {
   console.log(`╔════════════════════════════════════════╗`);
-  console.log(`║          ValiBNB Validator             ║`);
+  console.log(`║        BNB X402 Validator              ║`);
   console.log(`╚════════════════════════════════════════╝`);
   console.log(`🚀 Server running on port ${PORT}`);
   console.log(`📡 Network: ${process.env.NETWORK || 'mainnet'}`);

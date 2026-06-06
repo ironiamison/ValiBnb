@@ -2,7 +2,7 @@
 
 ## 🔒 Supported Versions
 
-Only the latest version of ValiBNB receives security updates.
+Only the latest version of BNB X402 Validator receives security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -16,7 +16,7 @@ Only the latest version of ValiBNB receives security updates.
 
 If you discover a security vulnerability, please report it by:
 
-1. **Email**: Send details to [security@validnb.org] (to be configured)
+1. **Email**: Send details to [security@bnbx402.org] (to be configured)
 2. **Security Advisories**: Use GitHub's Security Advisory feature
 
 ### What to Include
@@ -57,7 +57,7 @@ If you discover a security vulnerability, please report it by:
 
 ## 🛡️ Security Best Practices
 
-ValiBNB implements the following security measures:
+BNB X402 Validator implements the following security measures:
 
 ### Implemented
 - ✅ Helmet.js security headers
@@ -118,7 +118,7 @@ All API endpoints are rate-limited to prevent abuse:
 
 ### No Database
 
-ValiBNB doesn't store transaction data, reducing attack surface:
+BNB X402 Validator doesn't store transaction data, reducing attack surface:
 - No SQL injection risks
 - No data persistence
 - Stateless by design
@@ -137,7 +137,7 @@ Upcoming security improvements:
 ## 📞 Contact
 
 For security concerns:
-- Email: security@validnb.org (to be configured)
+- Email: security@bnbx402.org (to be configured)
 - GitHub: Use Security Advisory feature
 - Response time: 48 hours
 
@@ -147,5 +147,5 @@ We acknowledge security researchers who responsibly report vulnerabilities.
 
 ---
 
-**Thank you for helping keep ValiBNB secure!** 🔒
+**Thank you for helping keep BNB X402 Validator secure!** 🔒
 

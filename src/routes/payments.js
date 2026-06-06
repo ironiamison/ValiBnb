@@ -2,16 +2,17 @@ const express = require('express');
 const router = express.Router();
 const { verifyPayment, settlePayment } = require('../services/paymentService');
 
-// GET /supported - List supported payment kinds
-router.get('/supported', (req, res) => {
+function getSupportedPayments(req, res) {
   res.json({
     supported: ['exact'],
     description: 'Currently supports exact payment verification on BNB/BSC'
   });
-});
+}
 
-// POST /verify - Verify a payment
-router.post('/verify', async (req, res) => {
+// GET /supported - List supported payment kinds
+router.get('/supported', getSupportedPayments);
+
+async function verifyPaymentRoute(req, res) {
   try {
     const { 
       transactionHash, 
@@ -59,10 +60,12 @@ router.post('/verify', async (req, res) => {
       error: error.message
     });
   }
-});
+}
 
-// POST /settle - Settle a payment
-router.post('/settle', async (req, res) => {
+// POST /verify - Verify a payment
+router.post('/verify', verifyPaymentRoute);
+
+async function settlePaymentRoute(req, res) {
   try {
     const {
       transactionHash,
@@ -108,12 +111,14 @@ router.post('/settle', async (req, res) => {
       error: error.message
     });
   }
-});
+}
 
-// Root endpoint
-router.get('/', (req, res) => {
+// POST /settle - Settle a payment
+router.post('/settle', settlePaymentRoute);
+
+function getServiceInfo(req, res) {
   res.json({
-    service: 'ValiBNB',
+    service: 'BNB X402 Validator',
     description: 'Community-driven payment verification for Binance Smart Chain',
     version: '1.0.0',
     network: process.env.NETWORK || 'mainnet',
@@ -124,7 +129,15 @@ router.get('/', (req, res) => {
       'POST /settle': 'Settle a payment'
     }
   });
-});
+}
+
+// Root endpoint
+router.get('/', getServiceInfo);
 
 module.exports = router;
+module.exports.handlers = {
+  getSupportedPayments,
+  verifyPaymentRoute,
+  settlePaymentRoute
+};
 

@@ -1,4 +1,4 @@
-# ValiBNB - Real Working Test
+# BNB X402 Validator - Real Working Test
 
 ## 🎯 How to Prove It's Real and Working
 
@@ -7,7 +7,7 @@
 **What it proves:** The service is live and connected to BSC mainnet
 
 **Steps:**
-1. Visit: https://valibnb.com/health
+1. Visit: https://bnbx402.com/health
 2. You'll see:
    ```json
    {
@@ -35,7 +35,7 @@
 **Steps:**
 1. Go to BSCScan: https://bscscan.com
 2. Copy a recent BNB transfer transaction hash
-3. Visit ValiBNB: https://valibnb.com
+3. Visit BNB X402 Validator: https://bnbx402.com
 4. Click "Demo" tab → "Verify Payment"
 5. Fill in:
    - Transaction Hash: [paste from BSCScan]
@@ -57,7 +57,7 @@
 **Steps:**
 1. Send a small amount of BNB on mainnet (0.001 BNB)
 2. Copy the transaction hash from BSCScan
-3. Use the transaction hash in ValiBNB verification
+3. Use the transaction hash in BNB X402 Validator verification
 4. Get instant verification
 
 ---
@@ -68,7 +68,7 @@
 
 **Steps:**
 1. Check current BSC block: https://bscscan.com
-2. Visit: https://valibnb.com/health
+2. Visit: https://bnbx402.com/health
 3. Compare the block number
 4. **It should match within a few blocks!**
 
@@ -80,13 +80,13 @@
 
 ```bash
 # Health check
-curl https://valibnb.com/health
+curl https://bnbx402.com/health
 
 # Get supported payment types
-curl https://valibnb.com/supported
+curl https://bnbx402.com/supported
 
 # Verify a transaction (example)
-curl -X POST https://valibnb.com/verify \
+curl -X POST https://bnbx402.com/verify \
   -H "Content-Type: application/json" \
   -d '{
     "transactionHash": "0xYOUR_HASH",
@@ -106,7 +106,7 @@ curl -X POST https://valibnb.com/verify \
 
 1. Open BSCScan and show a recent transaction
 2. Copy transaction hash
-3. Open ValiBNB.com
+3. Open bnbx402.com
 4. Paste transaction details
 5. Click verify
 6. Show the result with block number and confirmations
@@ -141,21 +141,21 @@ curl -X POST https://valibnb.com/verify \
 
 ### Twitter Proof Post:
 ```
-🚀 ValiBNB is LIVE and verifying REAL BSC transactions!
+🚀 BNB X402 Validator is LIVE and verifying REAL BSC transactions!
 
 Just verified transaction 0x...
 ✅ Confirmations: 5
 ✅ Block: 66,061,234
 ✅ Status: Valid
 
-Try it yourself: valibnb.com
+Try it yourself: bnbx402.com
 
 Proof: [Screenshot of verification]
 ```
 
 ### LinkedIn Proof Post:
 ```
-ValiBNB: Real-Time BSC Transaction Verification
+BNB X402 Validator: Real-Time BSC Transaction Verification
 
 We're live and connected to BSC mainnet!
 
@@ -164,7 +164,7 @@ We're live and connected to BSC mainnet!
 ⚡ Response Time: <1s
 🔒 Status: Operational
 
-Try it: valibnb.com
+Try it: bnbx402.com
 ```
 
 ---
@@ -186,7 +186,7 @@ Try it: valibnb.com
 **Record a video showing:**
 1. Open BSCScan, find a real transaction
 2. Copy the transaction hash
-3. Open ValiBNB
+3. Open BNB X402 Validator
 4. Verify the transaction
 5. Show it matches BSCScan data
 

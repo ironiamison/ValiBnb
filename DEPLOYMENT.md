@@ -1,8 +1,8 @@
-# ValiBNB Deployment Guide
+# BNB X402 Validator Deployment Guide
 
 ## ✅ Production Ready
 
-ValiBNB is fully ready for deployment. All features will work the same way locally and in production because:
+BNB X402 Validator is fully ready for deployment. All features will work the same way locally and in production because:
 
 1. **Public RPC Endpoints** - BSC RPC endpoints are public and accessible from anywhere
 2. **No Local Dependencies** - Everything connects to external services
@@ -81,7 +81,7 @@ Set environment variables in Railway dashboard:
 
 ```bash
 # Install Heroku CLI
-heroku create validnb
+heroku create bnb-x402-validator
 
 # Set environment variables
 heroku config:set NODE_ENV=production
@@ -138,7 +138,7 @@ After deployment, you can add a custom domain:
 
 1. Deploy to platform
 2. Go to domain settings
-3. Add your domain (e.g., `validnb.com`)
+3. Add your domain (e.g., `bnbx402.com`)
 4. Update DNS records as instructed
 
 ## 📊 Monitoring

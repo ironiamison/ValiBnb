@@ -1,7 +1,7 @@
 {
-  "name": "validnb",
+  "name": "bnb-x402-validator",
   "version": "1.0.0",
-  "description": "ValiBNB - Community-driven payment verification for Binance Smart Chain",
+  "description": "BNB X402 Validator - Community-driven payment verification for Binance Smart Chain",
   "main": "src/index.js",
   "scripts": {
     "start": "node src/index.js",

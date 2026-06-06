@@ -3,249 +3,381 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ValiBNB - Payment Verification for Binance Smart Chain</title>
+    <meta name="description" content="CupVault is a transparent on-chain football sticker treasury that turns trading rewards into graded collectibles, holder prizes, and token burns.">
+    <title>CupVault - On-chain Football Sticker Treasury</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">
-                <span class="logo-icon">✓</span>
-                <span class="logo-text">ValiBNB</span>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Primary navigation">
+            <a class="brand" href="#top" aria-label="CupVault home">
+                <span class="brand-mark">CV</span>
+                <span>
+                    <strong>CupVault</strong>
+                    <small>$CVLT</small>
+                </span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="nav-links" data-nav-links>
+                <a href="#vault">Vault</a>
+                <a href="#engine">Engine</a>
+                <a href="#treasury">Treasury</a>
+                <a href="#proof">Proof</a>
+                <a href="#faq">FAQ</a>
+                <a class="nav-cta" href="#launch">Join launch</a>
             </div>
-            <div class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#api">API</a>
-                <a href="#demo">Demo</a>
-                <a href="https://x.com/VALIbnb" target="_blank" class="btn-secondary">Follow</a>
-                <a href="https://github.com/ironiamison/ValiBnb" target="_blank" class="btn-secondary">GitHub</a>
-            </div>
-        </div>
-    </nav>
+        </nav>
+    </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="gradient-text">ValiBNB</span><br>
-                    Payment Verification for Binance Smart Chain
-                </h1>
-                <p class="hero-subtitle">
-                    Community-driven payment verification for Binance Smart Chain. Fast, reliable, and free forever.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#demo" class="btn-primary">Try it Now</a>
-                    <a href="#api" class="btn-outline">View API Docs</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <div class="stat-value">99.9%</div>
-                        <div class="stat-label">Uptime</div>
+    <main id="top">
+        <section class="hero section-shell">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Fair-launch football collectibles treasury</p>
+                    <h1>Own the cup hype with a vault that buys real graded stickers.</h1>
+                    <p class="hero-text">
+                        CupVault turns creator rewards into a public collection of graded 2026 football stickers,
+                        weighted holder giveaways, and automatic buyback burns. Every round is posted on-chain.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#launch">Reserve launch alerts</a>
+                        <a class="btn btn-secondary" href="#vault">Explore target vault</a>
                     </div>
-                    <div class="stat">
-                        <div class="stat-value">&lt;1s</div>
-                        <div class="stat-label">Response Time</div>
-                    </div>
-                    <div class="stat">
-                        <div class="stat-value">∞</div>
-                        <div class="stat-label">Free</div>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="blockchain-visual">
-                    <div class="block"></div>
-                    <div class="block"></div>
-                    <div class="block"></div>
-                    <div class="block active"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <div class="container">
-            <h2 class="section-title">Why ValiBNB?</h2>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <h3>Secure & Reliable</h3>
-                    <p>Built with enterprise-grade security. Verify transactions with confidence knowing all payments are cryptographically validated.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Lightning Fast</h3>
-                    <p>Sub-second verification times. Get instant payment confirmation on the Binance Smart Chain network.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Network Agnostic</h3>
-                    <p>Works on both BSC mainnet and testnet. Switch networks seamlessly for development and production.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Developer Friendly</h3>
-                    <p>Simple REST API with comprehensive documentation. Integrate payment verification in minutes, not hours.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Real-time Monitoring</h3>
-                    <p>Track confirmations, verify amounts, and monitor transaction status in real-time across the BSC network.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>Free Forever</h3>
-                    <p>Community-driven and open-source. No fees, no hidden costs. Built for the BNB ecosystem by the community.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- API Section -->
-    <section id="api" class="api-section">
-        <div class="container">
-            <h2 class="section-title">API Endpoints</h2>
-            <div class="endpoint-cards">
-                <div class="endpoint-card">
-                    <div class="endpoint-header">
-                        <span class="method get">GET</span>
-                        <span class="endpoint-path">/health</span>
-                    </div>
-                    <p class="endpoint-desc">Health check endpoint</p>
-                    <div class="code-block">
-<pre>curl https://api.bnbx402.com/health</pre>
+                    <div class="contract-card" aria-label="Contract preview">
+                        <span>Launch CA</span>
+                        <code data-copy-value="CupVault launches fair on pump.fun">Fair-launching on pump.fun</code>
+                        <button type="button" class="copy-btn" data-copy="CupVault launches fair on pump.fun">Copy</button>
                     </div>
                 </div>
 
-                <div class="endpoint-card">
-                    <div class="endpoint-header">
-                        <span class="method get">GET</span>
-                        <span class="endpoint-path">/supported</span>
+                <div class="hero-panel" aria-label="CupVault dashboard preview">
+                    <div class="orb orb-one"></div>
+                    <div class="orb orb-two"></div>
+                    <div class="panel-top">
+                        <span class="live-dot"></span>
+                        <span>Round engine armed</span>
                     </div>
-                    <p class="endpoint-desc">List supported payment kinds</p>
-                    <div class="code-block">
-<pre>curl https://api.bnbx402.com/supported</pre>
+                    <div class="score-card">
+                        <span class="score-label">Projected first vault</span>
+                        <strong>Mbappe Color Match</strong>
+                        <p>Priority target once rewards hit the first acquisition threshold.</p>
                     </div>
-                </div>
-
-                <div class="endpoint-card">
-                    <div class="endpoint-header">
-                        <span class="method post">POST</span>
-                        <span class="endpoint-path">/verify</span>
-                    </div>
-                    <p class="endpoint-desc">Verify a payment transaction</p>
-                    <div class="code-block">
-<pre>curl -X POST https://api.bnbx402.com/verify \\
-  -H "Content-Type: application/json" \\
-  -d '{
-    "transactionHash": "0x...",
-    "fromAddress": "0x...",
-    "toAddress": "0x...",
-    "expectedAmount": "0.1"
-  }'</pre>
-                    </div>
-                </div>
-
-                <div class="endpoint-card">
-                    <div class="endpoint-header">
-                        <span class="method post">POST</span>
-                        <span class="endpoint-path">/settle</span>
-                    </div>
-                    <p class="endpoint-desc">Settle a payment</p>
-                    <div class="code-block">
-<pre>curl -X POST https://api.bnbx402.com/settle \\
-  -H "Content-Type: application/json" \\
-  -d '{
-    "transactionHash": "0x...",
-    "recipientAddress": "0x...",
-    "amount": "0.1"
-  }'</pre>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Demo -->
-    <section id="demo" class="demo-section">
-        <div class="container">
-            <h2 class="section-title">Try it Live</h2>
-            <div class="demo-card">
-                <div class="demo-tabs">
-                    <button class="tab-btn active" data-tab="verify">Verify Payment</button>
-                    <button class="tab-btn" data-tab="health">Health Check</button>
-                    <button class="tab-btn" data-tab="supported">Supported Types</button>
-                </div>
-
-                <div class="demo-content">
-                    <!-- Verify Tab -->
-                    <div id="verify-tab" class="tab-content active">
-                        <div class="form-group">
-                            <label>Transaction Hash</label>
-                            <input type="text" id="txHash" placeholder="0x..." class="input-field">
+                    <div class="round-meter">
+                        <div>
+                            <span>Funding progress</span>
+                            <strong data-progress-label>68%</strong>
                         </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label>From Address</label>
-                                <input type="text" id="fromAddress" placeholder="0x..." class="input-field">
-                            </div>
-                            <div class="form-group">
-                                <label>To Address</label>
-                                <input type="text" id="toAddress" placeholder="0x..." class="input-field">
-                            </div>
+                        <div class="meter">
+                            <span data-progress-bar></span>
                         </div>
-                        <div class="form-group">
-                            <label>Expected Amount (BNB)</label>
-                            <input type="text" id="expectedAmount" placeholder="0.1" class="input-field">
+                    </div>
+                    <div class="mini-ledger">
+                        <div>
+                            <span>Vault lane</span>
+                            <strong>55%</strong>
                         </div>
-                        <button onclick="verifyPayment()" class="btn-primary">Verify Transaction</button>
-                    </div>
-
-                    <!-- Health Tab -->
-                    <div id="health-tab" class="tab-content">
-                        <p>Check the health status of the BNB X402 Validator service.</p>
-                        <button onclick="checkHealth()" class="btn-primary">Check Health</button>
-                    </div>
-
-                    <!-- Supported Tab -->
-                    <div id="supported-tab" class="tab-content">
-                        <p>View the supported payment kinds and schemes.</p>
-                        <button onclick="checkSupported()" class="btn-primary">Get Supported Types</button>
-                    </div>
-
-                    <!-- Result -->
-                    <div id="result" class="result-box hidden">
-                        <h3>Response:</h3>
-                        <pre id="result-content"></pre>
+                        <div>
+                            <span>Holder prizes</span>
+                            <strong>30%</strong>
+                        </div>
+                        <div>
+                            <span>Burn lane</span>
+                            <strong>15%</strong>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Footer -->
+        <section class="metric-strip" aria-label="Treasury highlights">
+            <div class="container metrics-grid">
+                <div>
+                    <span>Round trigger</span>
+                    <strong>$300</strong>
+                </div>
+                <div>
+                    <span>Creator rewards to engine</span>
+                    <strong>100%</strong>
+                </div>
+                <div>
+                    <span>Team allocation</span>
+                    <strong>0%</strong>
+                </div>
+                <div>
+                    <span>Proof standard</span>
+                    <strong>Wallet + vault receipts</strong>
+                </div>
+            </div>
+        </section>
+
+        <section id="vault" class="section section-alt">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">The target vault</p>
+                    <h2>A watchlist built for collector demand, not random pulls.</h2>
+                    <p>
+                        The first acquisition queue prioritizes liquid stars, numbered parallels, and cards with
+                        visible marketplace comps before moving into deeper country sets.
+                    </p>
+                </div>
+
+                <div class="vault-toolbar" role="tablist" aria-label="Vault filters">
+                    <button class="filter-btn active" type="button" data-filter="all">All targets</button>
+                    <button class="filter-btn" type="button" data-filter="grail">Grails</button>
+                    <button class="filter-btn" type="button" data-filter="color">Color</button>
+                    <button class="filter-btn" type="button" data-filter="base">Base stack</button>
+                </div>
+
+                <div class="vault-grid" data-vault-grid>
+                    <article class="sticker-card" data-category="grail color">
+                        <div class="rank">#1</div>
+                        <div class="sticker-art portugal">POR</div>
+                        <div>
+                            <span class="card-kicker">Red shimmer parallel</span>
+                            <h3>Cristiano Ronaldo</h3>
+                            <p>#POR15 target grade 9+</p>
+                        </div>
+                        <strong>$1,250 comp</strong>
+                    </article>
+                    <article class="sticker-card" data-category="grail color">
+                        <div class="rank">#2</div>
+                        <div class="sticker-art argentina">ARG</div>
+                        <div>
+                            <span class="card-kicker">Blue wave parallel</span>
+                            <h3>Lionel Messi</h3>
+                            <p>#ARG17 target grade 9+</p>
+                        </div>
+                        <strong>$420 comp</strong>
+                    </article>
+                    <article class="sticker-card" data-category="color">
+                        <div class="rank">#3</div>
+                        <div class="sticker-art france">FRA</div>
+                        <div>
+                            <span class="card-kicker">Gold flood parallel</span>
+                            <h3>Kylian Mbappe</h3>
+                            <p>#FRA20 target grade 9+</p>
+                        </div>
+                        <strong>$360 comp</strong>
+                    </article>
+                    <article class="sticker-card" data-category="color">
+                        <div class="rank">#4</div>
+                        <div class="sticker-art spain">ESP</div>
+                        <div>
+                            <span class="card-kicker">Rookie chase color</span>
+                            <h3>Lamine Yamal</h3>
+                            <p>#ESP15 target grade 9+</p>
+                        </div>
+                        <strong>$310 comp</strong>
+                    </article>
+                    <article class="sticker-card" data-category="base">
+                        <div class="rank">#5</div>
+                        <div class="sticker-art norway">NOR</div>
+                        <div>
+                            <span class="card-kicker">Foundation stack</span>
+                            <h3>Erling Haaland</h3>
+                            <p>#NOR15 base lot</p>
+                        </div>
+                        <strong>$75 comp</strong>
+                    </article>
+                    <article class="sticker-card" data-category="base">
+                        <div class="rank">#6</div>
+                        <div class="sticker-art brazil">BRA</div>
+                        <div>
+                            <span class="card-kicker">Emerging market stack</span>
+                            <h3>Brazil prospect lot</h3>
+                            <p>Base and color watch</p>
+                        </div>
+                        <strong>$60 comp</strong>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="engine" class="section">
+            <div class="container engine-layout">
+                <div class="section-heading left">
+                    <p class="eyebrow">Competitive engine</p>
+                    <h2>Three lanes fire every round, with a larger holder prize lane.</h2>
+                    <p>
+                        CupVault keeps permanent backing as the majority spend, but makes holder rewards more visible:
+                        every funded cycle creates a vault buy, a real collectible giveaway, and a market burn.
+                    </p>
+                </div>
+                <div class="engine-cards">
+                    <article>
+                        <span class="percent">55%</span>
+                        <h3>Vault-backed buys</h3>
+                        <p>Acquire, grade, vault, and publish proof for stickers that deepen the collection floor.</p>
+                    </article>
+                    <article>
+                        <span class="percent">30%</span>
+                        <h3>Holder prize desk</h3>
+                        <p>Weighted entries based on holdings. Winners receive graded stickers or sealed chase packs.</p>
+                    </article>
+                    <article>
+                        <span class="percent">15%</span>
+                        <h3>Buyback and burn</h3>
+                        <p>Programmatic buy pressure removes supply and posts burn links in the round ledger.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="timeline" aria-label="Round process">
+                    <div><span>01</span><p>Trading generates creator rewards.</p></div>
+                    <div><span>02</span><p>Rewards collect in the public treasury wallet.</p></div>
+                    <div><span>03</span><p>At $300, the acquisition bot selects the next target.</p></div>
+                    <div><span>04</span><p>Vault proof, winner proof, and burn proof are posted.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="treasury" class="section section-alt">
+            <div class="container treasury-grid">
+                <div class="treasury-card">
+                    <p class="eyebrow">Open war chest</p>
+                    <h2>Treasury dashboard</h2>
+                    <dl>
+                        <div>
+                            <dt>Rewards on hand</dt>
+                            <dd data-counter data-target="204">$0</dd>
+                        </div>
+                        <div>
+                            <dt>Watchlist value</dt>
+                            <dd data-counter data-target="2475">$0</dd>
+                        </div>
+                        <div>
+                            <dt>Projected backing / 1M</dt>
+                            <dd data-counter data-target="18">$0</dd>
+                        </div>
+                    </dl>
+                </div>
+                <div class="next-buy">
+                    <span class="tag">Next acquisition</span>
+                    <h3>Kylian Mbappe Gold Flood</h3>
+                    <p>Target: $360 comp. The vault lane funds the buy first, then prize and burn lanes execute.</p>
+                    <div class="allocation">
+                        <span style="--width: 55%">Vault</span>
+                        <span style="--width: 30%">Prize</span>
+                        <span style="--width: 15%">Burn</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proof" class="section">
+            <div class="container proof-layout">
+                <div class="section-heading left">
+                    <p class="eyebrow">Proof-first ledger</p>
+                    <h2>Every cycle leaves a public paper trail.</h2>
+                    <p>
+                        The launch ledger is ready for marketplace receipts, grading submissions, vault IDs,
+                        randomized holder selection, and burn transactions.
+                    </p>
+                </div>
+                <div class="ledger">
+                    <div class="ledger-row">
+                        <span>Round 001</span>
+                        <strong>Pending trigger</strong>
+                        <em>Awaiting $300 rewards</em>
+                    </div>
+                    <div class="ledger-row muted">
+                        <span>Vault proof</span>
+                        <strong>Receipt slot</strong>
+                        <em>Collector vault ID</em>
+                    </div>
+                    <div class="ledger-row muted">
+                        <span>Prize proof</span>
+                        <strong>Winner slot</strong>
+                        <em>Randomness hash</em>
+                    </div>
+                    <div class="ledger-row muted">
+                        <span>Burn proof</span>
+                        <strong>Tx slot</strong>
+                        <em>Explorer link</em>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="launch" class="section launch-section">
+            <div class="container launch-card">
+                <div>
+                    <p class="eyebrow">Get in before kickoff</p>
+                    <h2>Join CupVault launch alerts.</h2>
+                    <p>
+                        Track the fair launch, treasury wallet, first acquisition, and Round 001 proof as soon as they go live.
+                    </p>
+                </div>
+                <form class="launch-form" data-launch-form>
+                    <label for="walletOrEmail">Wallet, email, or X handle</label>
+                    <div>
+                        <input id="walletOrEmail" name="walletOrEmail" type="text" placeholder="@handle or wallet address" required>
+                        <button class="btn btn-primary" type="submit">Notify me</button>
+                    </div>
+                    <p class="form-status" data-form-status aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="faq" class="section section-alt">
+            <div class="container faq-layout">
+                <div class="section-heading left">
+                    <p class="eyebrow">FAQ</p>
+                    <h2>Built for collectors who want receipts.</h2>
+                    <p>CupVault is a launch-ready concept and is not affiliated with FIFA, Panini, pump.fun, or any grading/vaulting provider.</p>
+                </div>
+                <div class="faq-list">
+                    <details open>
+                        <summary>How is this different from FIFA Strategy?</summary>
+                        <p>CupVault uses a distinct brand, a larger holder prize lane, a $300 trigger, and a target queue focused on liquidity scores and published comp history.</p>
+                    </details>
+                    <details>
+                        <summary>Where do treasury funds come from?</summary>
+                        <p>The model sends 100% of creator rewards into the engine wallet. Rounds execute only after the public threshold is funded.</p>
+                    </details>
+                    <details>
+                        <summary>How are holders rewarded?</summary>
+                        <p>Balances convert into weighted tickets. Winners receive a posted proof package with the random seed, wallet, and shipped or vaulted prize.</p>
+                    </details>
+                    <details>
+                        <summary>Is this financial advice?</summary>
+                        <p>No. This is a collectible-focused crypto launch concept. Tokens and collectibles are risky and can lose value.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-col">
-                    <div class="logo">
-                        <span class="logo-icon">✓</span>
-                        <span class="logo-text">ValiBNB</span>
-                    </div>
-                    <p>Community-driven payment verification for Binance Smart Chain</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Resources</h4>
-                    <a href="#api">API Documentation</a>
-                    <a href="https://github.com/ironiamison/ValiBnb" target="_blank">GitHub</a>
-                    <a href="https://www.binance.org" target="_blank">Binance Smart Chain</a>
-                </div>
-                <div class="footer-col">
-                    <h4>Connect</h4>
-                    <a href="https://x.com/VALIbnb" target="_blank">Follow on X (Twitter)</a>
-                    <a href="https://github.com/ironiamison/ValiBnb/issues" target="_blank">Report Issue</a>
-                    <a href="https://bscscan.com/address/0x4588B51Db8f8530908b79e51237c4dC4D7a8e860" target="_blank">💛 Donate BNB</a>
-                </div>
+        <div class="container footer-grid">
+            <div>
+                <a class="brand" href="#top">
+                    <span class="brand-mark">CV</span>
+                    <span>
+                        <strong>CupVault</strong>
+                        <small>$CVLT</small>
+                    </span>
+                </a>
+                <p>A football sticker treasury concept built for transparent collector-backed crypto launches.</p>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 ValiBNB. Open source and free forever.</p>
+            <div>
+                <h3>Navigate</h3>
+                <a href="#vault">Vault</a>
+                <a href="#engine">Engine</a>
+                <a href="#treasury">Treasury</a>
+                <a href="#proof">Proof</a>
+            </div>
+            <div>
+                <h3>Launch notes</h3>
+                <p>Fair-launch concept. No presale, no team allocation, public proof ledger.</p>
             </div>
         </div>
     </footer>
@@ -253,4 +385,3 @@
     <script src="script.js"></script>
 </body>
 </html>
-
